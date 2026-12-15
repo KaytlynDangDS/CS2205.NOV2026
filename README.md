@@ -6,9 +6,9 @@
 
 ## Đề tài
 
-**PHÁT HIỆN ẢNH GIẢ MẠO DO AI TẠO VÀ ĐỊNH VỊ VÙNG BỊ CHỈNH SỬA TRÊN NHIỀU MIỀN DỮ LIỆU**
+**PHÁT HIỆN ẢNH DO AI TẠO BỀN VỮNG TRƯỚC BIẾN ĐỔI TRÊN MẠNG XÃ HỘI BẰNG CƠ CHẾ THÍCH NGHI THEO MỨC SUY GIẢM VÀ HIỆU CHỈNH ĐỘ TIN CẬY**
 
-*Cross-Domain Detection and Localization of AI-Forged Images*
+*Degradation-Aware Adaptive Fusion and Calibration for Robust AI-Generated Image Detection in the Wild*
 
 ## Tài liệu
 
@@ -18,6 +18,8 @@
 | Slide trình bày | [CS2205.NOV2026.DeCuong.FinalReport.Slide.pdf](CS2205.NOV2026.DeCuong.FinalReport.Slide.pdf) |
 | Poster | [CS2205.NOV2026.DeCuong.FinalReport.Poster.pdf](CS2205.NOV2026.DeCuong.FinalReport.Poster.pdf) |
 
+File gốc: [Đề cương (.docx)](<Dang Thi Thuy Hong- CS2205.NOV2026.DeCuong.FinalReport.Doc.docx>) · [Slide (.pptx)](<Hong Dang Thi Thuy - CS2205.NOV2026.DeCuong.FinalReport.Slide.pptx>) · [Poster (.pptx)](<Hong Dang Thi Thuy - CS2205.NOV2026.DeCuong.FinalReport.Poster.pptx>)
+
 ## Video trình bày
 
-YouTube: (sẽ cập nhật)
+YouTube: https://youtu.be/0gO3dUhB-_A
