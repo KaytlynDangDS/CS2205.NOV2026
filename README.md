@@ -22,4 +22,4 @@ File gốc: [Đề cương (.docx)](<Dang Thi Thuy Hong- CS2205.NOV2026.DeCuong.
 
 ## Video trình bày
 
-YouTube: https://youtu.be/0gO3dUhB-_A
+YouTube: https://youtu.be/5xfTEiXKkXA
